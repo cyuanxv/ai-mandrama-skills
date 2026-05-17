@@ -45,7 +45,7 @@
 
 ```bash
 # 克隆本仓库到任意位置
-git clone https://github.com/<你的用户名>/ai-mandrama-skills.git
+git clone https://github.com/cyuanxv/ai-mandrama-skills.git
 
 # 链接(或复制) skill 到 ~/.claude/skills/
 ln -s "$(pwd)/ai-mandrama-skills/skills/ai-mandrama-pipeline" ~/.claude/skills/ai-mandrama-pipeline

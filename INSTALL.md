@@ -91,7 +91,7 @@ Linux 上需要装中文字体包(`fonts-noto-cjk` 之类)+ 替换 SKILL.md 里�
 
 ```bash
 cd ~
-git clone https://github.com/<你的用户名>/ai-mandrama-skills.git
+git clone https://github.com/cyuanxv/ai-mandrama-skills.git
 
 mkdir -p ~/.claude/skills
 ln -s "$(pwd)/ai-mandrama-skills/skills/ai-mandrama-pipeline" ~/.claude/skills/ai-mandrama-pipeline
@@ -103,7 +103,7 @@ ln -s "$(pwd)/ai-mandrama-skills/skills/edge-tts-chinese-roleplay" ~/.claude/ski
 ### 方案 B:复制(简单)
 
 ```bash
-git clone https://github.com/<你的用户名>/ai-mandrama-skills.git /tmp/ai-mandrama-skills
+git clone https://github.com/cyuanxv/ai-mandrama-skills.git /tmp/ai-mandrama-skills
 cp -r /tmp/ai-mandrama-skills/skills/* ~/.claude/skills/
 ```
 

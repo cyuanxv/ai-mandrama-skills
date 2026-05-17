@@ -47,7 +47,7 @@
 ```bash
 # 1. Fork 仓库
 # 2. clone 自己的 fork
-git clone https://github.com/<你的用户名>/ai-mandrama-skills.git
+git clone https://github.com/cyuanxv/ai-mandrama-skills.git
 
 # 3. 创建分支
 git checkout -b feat/add-<topic>
@@ -93,5 +93,5 @@ PM 用户更容易扫读表格。优先用 markdown 表格归纳:
 
 ## 反馈渠道
 
-- **Issue**:https://github.com/<你的用户名>/ai-mandrama-skills/issues
+- **Issue**:https://github.com/cyuanxv/ai-mandrama-skills/issues
 - **新踩坑分享**:Discussion 区开"踩坑日记"贴
