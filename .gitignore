@@ -1,0 +1,51 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# 运行时产物(单次创作的临时文件,不归档)
+/tmp/
+*.log
+*.tmp
+
+# AI 短剧项目实际产出物(过大,只保留制作过程文档)
+AI短剧_*/03_资产库/
+AI短剧_*/04_单镜头生图/
+AI短剧_*/05_单镜头生视频/
+AI短剧_*/06_首尾帧素材/
+AI短剧_*/08_成片/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 不发布的本地备份
+*.bak
+*.backup
+*_v[0-9]*.bak
+
+# 大体积二进制(发布到 github 容易超限)
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.aiff
+*.wav
+*.mp3
+*.zip
+*.tar.gz
+
+# 但保留 examples 下的小截图(如有)
+!examples/*.png
+!examples/*.jpg
